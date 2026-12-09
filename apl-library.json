@@ -1,20 +1,20 @@
 {
-  "name": "landingai_ade",
-  "package": "landingai-ade",
-  "version": "1.0.0",
-  "title": "مكتبة landingai_ade — مكتبة landingai_ade للغة APL للغة APL",
-  "description": "مكتبة landingai_ade للغة APL. كلمات عربية للغة APL تلف حزمة landingai_ade.",
-  "entry": "landingai_ade_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "landingai-ade"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "landingai_ade"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-landingai_ade"
+ "name": "landingai_ade",
+ "package": "landingai-ade",
+ "version": "1.0.0",
+ "title": "مكتبة landingai_ade للغة APL",
+ "description": "مكتبة landingai_ade للغة APL. كلمات عربية للغة APL تلف حزمة landingai_ade.",
+ "entry": "landingai_ade_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "landingai-ade"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "landingai_ade"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-landingai_ade"
 }
